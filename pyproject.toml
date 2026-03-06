@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spec-driven-implementation"
+version = "0.1.0"
+description = "YAML spec parser that dispatches tasks to multiple agents with dependency-aware execution"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0"]
+
+[project.scripts]
+spec-driven = "spec_driven_implementation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
